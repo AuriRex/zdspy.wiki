@@ -65,6 +65,8 @@ Each entry is 2 Bytes long and saved as little endian like the palette informati
 
 Every Tile can be fliped horizontally and vertically when the correct bits are set.
 
+The Tile number is an index refencing the tiles from the .nbfc / Tiles file.
+
 ### .nbfs Format
 P  = palette number (always zero in this case)
 
