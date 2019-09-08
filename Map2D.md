@@ -61,6 +61,8 @@ This file tells the game how to arrange the tiles on the screen.
 
 It contains 32 x 24 instructions (NDS Screen Resolution 256x192px) for a total of 768 entrys.
 
+Each entry is 2 Bytes long and saved as little endian like the palette information.
+
 Every Tile can be fliped horizontally and vertically when the correct bits are set.
 
 ### .nbfs Format
