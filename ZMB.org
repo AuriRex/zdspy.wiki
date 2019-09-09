@@ -58,7 +58,7 @@ Default Sub-Header with Children count.
 |00|char[4]|magic Sub-Header string|
 |04|u32|Sub-Element length (starting from local offset 00)|
 |08|u16|Children count|
-|0A|/padding/|2 byte 'FF FF'|
+|0A| /padding/ |2 byte 'FF FF'|
 
 *** WARP Element
 One WARP Element is 24 Bytes long.
@@ -67,8 +67,8 @@ One WARP Element is 24 Bytes long.
 |00|u8|Warp ID / Unique ID / Primary Key|
 |01|u8|Fade / Transition Type|
 |02|u8|Area ID|
-|03|u8|Destination Warp ID /[BigEndian]/|
-|04|char[16]|Destination Map Name|
+|03|u8|Destination Warp ID|
+|04|char[16]|Destination Map Name /[BigEndian]/ |
 |14|u32|Links Run Direction|
 
 ** MPOB / ?? Object Header
