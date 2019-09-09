@@ -1,0 +1,21 @@
+*Welcome to the zdspy wiki!*
+
+* Status
+
+NI = Not Implemented /
+PI = Partially Implemented /
+FI = Fully Implemented
+
+|Extension|Description|Read|Write|Notes|
+|---------|-----------|----|-----|-----|
+|.mcb|Unknown|NI|NI||
+|.nsbmd|3D Model|PI|NI||
+|.zcb|Collision File|NI|NI||
+|.zmb|Object, NPC, Area settings, Camera, Warps, Player settings, ...|PI|PI||
+|.zob|Unknown|NI|NI||
+|.clb|Course List Binary|PI|PI||
+|.zab|Arranges multi-area Maps|PI|PI||
+|.nbfp|Map2D Palette File|FI|NI||
+|.nbfc|Map2D Tile Set File|FI|NI||
+|.nbfs|Map2D Screen Resource File|FI|NI||
+|.bhio|Object Something File|PI|PI|root/MapObj/param.bhio|
