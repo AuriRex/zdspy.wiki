@@ -1,6 +1,10 @@
 * Map / Level
 
-A Map is a folder in the *root/Map/* directory. Each Map has to have a *course.bin* file and one or more *mapAC.bin* (AC = Area Code) files.
+A Map is a seperate folder in the *root/Map/* directory. Each Map has to have a *course.bin* file and one or more *mapAC.bin* (AC = Area Code) files:
+
++ *root/Map/boss_wind/*
++ - course.bin
++ - map00.bin
 
 ** course.bin
 
