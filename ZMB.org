@@ -1,0 +1,49 @@
+* ZMB File
+
+All values are stored as little endian except if stated otherwise.
+
+|Offset|Type|Description|
+|------|----|-----------|
+|00|char[8]|always magic string 'BPAM1BMZ'|
+|08|u32|File Size|
+|0C|u32|Unknown|
+|10|u8[16]|always '04 03 02 01 04 03 02 01 04 03 02 01 04 03 02 01'|
+|20|sub_headers[9]|9 different sub-headers with varying sizes|
+
+* Sub Headers
+
+todo
+
++ ROMB
++ ARAB
++ PLYR
++ CAME
++ RALB
++ ROOM
++ WARP
++ MPOB
++ NPCA
+
+Every Sub-Header has the same initial fields:
+|Offset|Type|Description|
+|------|----|-----------|
+|00|char[4]|magic Sub-Header string|
+|04|u32|Sub-Header length (starting from local offset 00)|
+
+** ROMB / Read Only Memory Binary? Header
+
+** ARAB / Area Bounds? Header
+
+** PLYR / Player Header
+
+** CAME / Camera Header
+
+** RALB / ??? Header
+
+** ROOM / Room Header
+
+** WARP / Warp Header
+
+** MPOB / ?? Object Header
+
+** NPCA / NPC Header
