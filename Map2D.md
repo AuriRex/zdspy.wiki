@@ -1,9 +1,9 @@
 # Map2D
 
 Map2D files are stored in the games **root/Map2D/** folder.
-Almost every Map (Island / Dungeon) in the game has its own Map2D files for each individual Area.
+Almost every [Map](https://github.com/AuriRex/zdspy/wiki/Map-%7C-Level) in the game has its own Map2D files for each individual Area.
 
-The files are saved in a folder that is named the same as the Map the Map2D belongs to as either **map[two digit area number].bin** or **mapwd.bin**.
+The files are saved in a folder that is named the same as the Map the Map2D belongs to as either **map[AreaCode].bin** or **mapwd.bin**.
 
 Examples:
 * map00.bin
