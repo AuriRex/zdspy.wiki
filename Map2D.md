@@ -3,7 +3,7 @@
 Map2D files are stored in the games **root/Map2D/** folder.
 Almost every [Map](https://github.com/AuriRex/zdspy/wiki/Map-%7C-Level) in the game has its own Map2D files for each individual Area.
 
-The files are saved in a folder that is named the same as the Map the Map2D belongs to as either **map[AreaCode].bin** or **mapwd.bin**.
+The files are saved in a folder that is named the same as the Map that the Map2D belongs to as either **map[[AreaCode](https://github.com/AuriRex/zdspy/wiki/Map-%7C-Level#mapacbin-area)].bin** or **mapwd.bin**.
 
 Examples:
 * map00.bin
@@ -29,7 +29,7 @@ The Map2D file format consists of one **lz10 compressed NARC File** that contain
 
 This file contains every color used in the map.
 
-The file contains 256 colors and stores each one in 2 Bytes in the **BGR555** format as **little endian**
+The file contains 256 colors and stores each one in 2 Bytes in the **BGR555** format as **little endian**.
 
 ### BGR555
 X = Nothing / Unused
