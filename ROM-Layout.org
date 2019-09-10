@@ -5,8 +5,8 @@ Warning: this information might not be 100% correct
 
 |Folder|Info|
 |------|----|
-|/Map/|Stores all Map files / islands, dungeons - models, textures and files that reference objects|
-|/Map2D/|All 2D top screen maps and sea charts|
+|/[[https://github.com/AuriRex/zdspy/wiki/Map-%7C-Level][Map]]/|Stores all Map files / islands, dungeons - models, textures and files that reference objects|
+|/[[https://github.com/AuriRex/zdspy/wiki/Map2D][Map2D]]/|All 2D top screen maps and sea charts|
 |/MapObj/|Objects such as doors, trees and rocks|
 |/MapUnit/|Texture animation for different environments (Safe zones in dungeons animation)|
 |/Npc/|NPC models, textures and animations|
