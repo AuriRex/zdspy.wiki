@@ -6,16 +6,17 @@ NI = Not Implemented /
 PI = Partially Implemented /
 FI = Fully Implemented
 
-|Extension|Description|Read|Write|Notes|
-|---------|-----------|----|-----|-----|
-|.mcb|Unknown|NI|NI||
+|Extension|Description|Read|Write|Occurrence|
+|---------|-----------|----|-----|----------|
+|.mcb|Unknown|NI|NI|-> [[https://github.com/AuriRex/zdspy/wiki/Map-%7C-Level][Map / Level]]|
 |.nsbmd|3D Model|PI|NI||
-|.zcb|Collision File|NI|NI||
-|.zmb|Object, NPC, Area settings, Camera, Warps, Player settings, ...|PI|PI||
-|.zob|Unknown|NI|NI||
+|.zcb|Collision File|NI|NI|-> [[https://github.com/AuriRex/zdspy/wiki/Map-%7C-Level][Map / Level]]|
+|.zmb|Object, NPC, Area settings, Camera, Warps, Player settings, ...|PI|PI|-> [[https://github.com/AuriRex/zdspy/wiki/Map-%7C-Level][Map / Level]]|
+|.zob|Unknown|NI|NI|-> [[https://github.com/AuriRex/zdspy/wiki/Map-%7C-Level][Map / Level]]|
 |.clb|Course List Binary|PI|PI||
-|.zab|Arranges multi-area Maps|PI|PI||
-|.nbfp|Map2D Palette File|FI|NI||
-|.nbfc|Map2D Tile Set File|FI|NI||
-|.nbfs|Map2D Screen Resource File|FI|NI||
+|.zab|Arranges multi-area Maps|PI|PI|-> [[https://github.com/AuriRex/zdspy/wiki/Map-%7C-Level][Map / Level]]|
+|.nbfp|Map2D Palette File|FI|NI|root/Map2d/ -> [[https://github.com/AuriRex/zdspy/wiki/Map2D][Map2D]]|
+|.nbfc|Map2D Tile Set File|FI|NI|root/Map2d/ -> [[https://github.com/AuriRex/zdspy/wiki/Map2D][Map2D]]|
+|.nbfs|Map2D Screen Resource File|FI|NI|root/Map2d/ -> [[https://github.com/AuriRex/zdspy/wiki/Map2D][Map2D]]|
 |.bhio|Object Something File|PI|PI|root/MapObj/param.bhio|
+|.nsbtx|Texture File|NI|NI||
