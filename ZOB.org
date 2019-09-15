@@ -1,0 +1,21 @@
+* ZOLB / Zelda Object List Binary
+
+|Offset|Type|Description|
+|------|----|-----------|
+|00|char[4]|always magic string ‘ZOLB’|
+|04|u32|File Size|
+|08|u16|Unknown 1|
+|0A|u16|Unknown 2|
+|0C|u16|Children count|
+|0E| /padding/ |0xFF|
+|10|Children[x]|objects stored in 4 Byte each|
+
+** motype.zob Element
+
+todo
+
+** npctype.zob Element
+
+|Offset|Type|Description|
+|------|----|-----------|
+|00|char[4]| 4 character npc short id -> *Little Endian* |
