@@ -1,5 +1,7 @@
 * ZOLB / Zelda Object List Binary
 
+Contained in the course.bin file in every Map.
+
 |Offset|Type|Description|
 |------|----|-----------|
 |00|char[4]|always magic string ‘ZOLB’|
