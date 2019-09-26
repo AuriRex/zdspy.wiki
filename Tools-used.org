@@ -3,6 +3,6 @@
 |Program|Description|
 |-------|-----------|
 |HxD|Hex Editor for reverse engineering file formats|
-|EveryFileExplorer|Opening roms and extracting / replacing single files|
+|EveryFileExplorer|Opening roms and extracting / replacing single files and opening narc archives|
 |dsbuff|Extracting / Repacking an entire nds rom|
 |VSCode|writing code...|
