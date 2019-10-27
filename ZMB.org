@@ -49,7 +49,8 @@ Seems to be related with Phantom paths.
 ** ROOM / Room Header
 
 Music ID
-Environment Lighting (Unused in game)
+
+Environment Lighting (unused in game)
 
 ** WARP / Warp Header
 Default Sub-Header with Children count.
