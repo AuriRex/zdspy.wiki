@@ -26,7 +26,7 @@ The course.bin contains all textures used in the Map aswell as a *.zab* file tha
 This is what I would consider an *Area*, a small portion of a larger Map (one island / one dungeon = one Map)
 This is again a lz10 compressed NARC file.
 
-The AC (Area Code) has to be a decimal number. (well atleast every area in the game is decimal) todo: investigate further
+The AC (Area Code) has to be a two digit decimal number. todo: investigate further
 
 *** mapAC.bin Layout
 + *mcb/*
