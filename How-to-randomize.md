@@ -35,7 +35,7 @@ You may close this window once ndspy is installed.
 ![Install ndspy](https://cdn.discordapp.com/attachments/369815362696380416/647217744252502046/4_install_ndspy.gif "Install ndspy")
 
 # Step 4
-Download [this](https://github.com/AuriRex/zdspy "zdspy") Repository and unzip it either with windows (double click and dragging the content out should work) or any other Program.
+Download [this](https://github.com/AuriRex/zdspy "zdspy") Repository and unzip it either with windows (double click and dragging the content out should work) or any other Program. (I'm using [7zip](https://www.7-zip.org/ "7-Zip"))
 
 ![Download this Repository](https://cdn.discordapp.com/attachments/369815362696380416/647217799541948417/5_download_repo.gif "Download this Repository")
 
